@@ -1,5 +1,5 @@
 {
-"version": "1.0.0",
-"apkUrl": "https://github.com/SEU_USUARIO/SEU_REPOSITORIO/releases/download/v1.0.0/app-release.apk",
-"notes": "Lançamento oficial! Inclui catálogos completos, player com controle de proporção, filtros avançados e tema personalizável."
+  "version": "1.0.1",
+  "releaseUrl": "https://github.com/releases/latest",
+  "notes": "Novos filtros, player melhorado e correções de episódios."
 }
