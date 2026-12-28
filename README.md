@@ -8,7 +8,7 @@
 [![Plataforma](https://shields.io)](https://github.com)
 [![Protocolo](https://shields.io)](#suporte-a-addons)
 
-[📥 **BAIXAR ÚLTIMA VERSÃO (.APK)**](https://github.com)
+[📥 **BAIXAR ÚLTIMA VERSÃO (.APK)**](https://github.com/caiogamesbr96-create/cinestream/releases)
 
 </div>
 
