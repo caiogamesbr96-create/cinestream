@@ -1,0 +1,69 @@
+name: Atualizar versao.json Automaticamente
+
+on:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+jobs:
+  update-version-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Gerar novo versao.json com os dados da Release
+        env:
+          TAG_NAME: ${{ github.event.release.tag_name }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request, re
+
+          tag = os.environ["TAG_NAME"].lstrip("vV")
+          repo = os.environ["REPO"]
+          release_url = os.environ["RELEASE_URL"]
+          notes = os.environ["RELEASE_BODY"] or f"Atualização oficial versão {tag}"
+
+          parts = [int(x) for x in re.findall(r'\d+', tag)]
+          version_code = (parts[0] * 100 + parts[1] * 10 + parts[2]) if len(parts) >= 3 else 130
+
+          api_url = f"https://github.com{repo}/releases/tags/{os.environ['TAG_NAME']}"
+          req = urllib.request.Request(api_url, headers={"User-Agent": "GitHub-Actions"})
+          apk_url = f"https://github.com{repo}/releases/latest"
+
+          try:
+              with urllib.request.urlopen(req) as resp:
+                  data = json.loads(resp.read().decode())
+                  for asset in data.get("assets", []):
+                      if asset["name"].endswith(".apk"):
+                          apk_url = asset["browser_download_url"]
+                          break
+          except Exception as e:
+              print("Aviso ao buscar asset:", e)
+
+          payload = {
+              "appName": "CineStream",
+              "version": tag,
+              "versionCode": version_code,
+              "mandatory": False,
+              "releaseUrl": release_url,
+              "apkUrl": apk_url,
+              "platforms": ["Android Mobile", "Android TV / Google TV", "TV Box"],
+              "notes": notes
+          }
+
+          with open("versao.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2, ensure_ascii=False)
+          EOF
+
+      - name: Salvar versao.json atualizado no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add versao.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: atualiza versao.json para ${{ github.event.release.tag_name }}" && git push)
