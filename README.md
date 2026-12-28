@@ -1,22 +1,52 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 🎬 CineStream
+
+**Plataforma Híbrida de Organização e Reprodução de Catálogos para Android Mobile, Smart TV & TV Box**
+
+[![Versão Atual](https://shields.io)](https://github.com)
+[![Plataforma](https://shields.io)](https://github.com)
+[![Protocolo](https://shields.io)](#suporte-a-addons)
+
+[📥 **BAIXAR ÚLTIMA VERSÃO (.APK)**]([https://github.com](https://github.com/caiogamesbr96-create/cinestream/releases)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 📖 Sobre o Projeto
 
-View your app in AI Studio: https://ai.studio/apps/896e75b3-509b-4ee4-a952-620ff1d00874
+O **CineStream** é um aplicativo híbrido desenvolvido para funcionar tanto em **celulares Android** (interface por toque) quanto em **Smart TVs e TV Boxes** (navegação espacial otimizada para controle remoto D-Pad). Compatível com o protocolo aberto de Addons, reúne catálogos completos de **Filmes, Séries e Animes** em um só lugar.
 
-## Run Locally
+---
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+## ✨ Funcionalidades Principais
 
+| Recurso | Descrição |
+| :--- | :--- |
+| **🧩 Multi-Addons Unificados** | Consulta simultaneamente todos os addons instalados (`manifest.json`), unindo todas as fontes disponíveis em filmes, séries e animes. |
+| **🎌 Aba Exclusiva de Animes** | Catálogos dedicados, banner em destaque, organização por temporadas e episódios completos. |
+| **📺 Modo Híbrido (Celular + TV Box)** | Adaptação automática de escala, foco luminoso para controle remoto e modo de alta performance para TV Boxes antigas. |
+| **🎥 Player Avançado** | Troca de servidor/fonte no meio do vídeo mantendo o minuto exato, legendas personalizáveis, ajuste de proporção (*Aspect Ratio*), velocidade, timer de sono e suporte P2P/Magnet. |
+| **📥 Downloads Offline** | Baixe episódios e filmes para assistir sem conexão com a internet. |
+| **☁️ Sincronização & Perfis** | Pareamento rápido entre Celular e TV via QR Code, até 4 perfis separados e backup completo em `.json`. |
+| **🔄 Auto-Atualização** | Conectado diretamente a este repositório para avisar sempre que uma nova release for publicada. |
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+---
+
+## 📲 Como Instalar
+
+### 📱 No Celular Android
+1. Acesse a página oficial de **[Releases](https://github.com)**.
+2. Toque no arquivo **`.apk`** na seção **Assets** para fazer o download.
+3. Abra o arquivo baixado e confirme a instalação (habilite *"Instalar apps desconhecidos"* se solicitado).
+
+### 📺 Na Smart TV / Google TV / TV Box
+1. Instale o aplicativo **Downloader** ou **Send Files to TV** na sua TV Box.
+2. Envie o arquivo `.apk` baixado ou acesse diretamente: `https://github.com`.
+3. Instale o aplicativo — ele aparecerá automaticamente na tela inicial da sua TV.
+
+---
+
+## 🔄 Como Atualizar o Aplicativo
+Abra o **CineStream** -> vá em **Configurações** -> clique em **Verificar Atualizações no GitHub**. Se houver uma versão mais nova que a instalada, o aplicativo abrirá a página de download automaticamente mantendo todos os seus addons, perfis e progresso salvos.
