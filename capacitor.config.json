@@ -1,0 +1,15 @@
+{
+  "appId": "com.caiogames.cinestream",
+  "appName": "CineStream",
+  "webDir": "dist",
+  "server": {
+    "iosScheme": "https",
+    "allowsLinkPreview": false
+  },
+  "ios": {
+    "allowsLinkPreview": false,
+    "allowsInlineMediaPlayback": true,
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
