@@ -1,26 +1,52 @@
-# cinestream
-🎬 [CineStream]
+<div align="center">
 
-Um reprodutor e organizador de catálogos moderno para Android, desenvolvido para oferecer uma experiência fluida, personalizável e compatível com addons abertos.
+# 🎬 CineStream
 
-✨ Principais Recursos
+**Plataforma Híbrida de Organização e Reprodução de Catálogos para Android Mobile, Smart TV & TV Box**
 
-• 🧩 Suporte a Addons Abertos: Adicione e gerencie seus catálogos favoritos usando links manifest.json com carregamento completo de todas as temporadas e episódios.
-• 🎥 Player Inteligente e Completo:
-	• Controle de volume e ajuste de proporção de tela (Aspect Ratio).
-	• Botões rápidos de avanço e retrocesso sincronizados (-10s / +10s).
-	• Atalhos automáticos de Pular Intro e Próximo Episódio nos momentos finais.
-	• Tela sempre ativa durante a reprodução e abertura automática em players externos quando necessário.
-• 🔍 Pesquisa e Filtros Avançados: Encontre títulos por gênero, ano, avaliação e na categoria especial Feitos por Fãs.
-• 🎨 Personalização Total: Escolha livremente qualquer cor para a interface, alterne entre Modo Escuro e Claro e mude o idioma do aplicativo.
-• 🔄 Atualização Automática: Receba avisos dentro do próprio aplicativo sempre que uma nova versão estiver disponível.
+[![Versão Atual](https://shields.io)](https://github.com)
+[![Plataforma](https://shields.io)](https://github.com)
+[![Protocolo](https://shields.io)](#suporte-a-addons)
 
-📥 Como Baixar e Instalar (Android)
+[📥 **BAIXAR ÚLTIMA VERSÃO (.APK)**](https://github.com)
 
-1. Acesse a aba Releases aqui no GitHub.
-2. Baixe o arquivo .apk da versão mais recente.
-3. No seu celular Android, abra o arquivo baixado e permita a instalação de fontes desconhecidas, se solicitado.
+</div>
 
-⚙️ Configuração de Atualização Automática
+---
 
-Este repositório utiliza o arquivo versao.json para notificar os usuários sobre novas versões diretamente na tela inicial do aplicativo.
+## 📖 Sobre o Projeto
+
+O **CineStream** é um aplicativo híbrido desenvolvido para funcionar tanto em **celulares Android** (interface por toque) quanto em **Smart TVs e TV Boxes** (navegação espacial otimizada para controle remoto D-Pad). Compatível com o protocolo aberto de Addons, reúne catálogos completos de **Filmes, Séries e Animes** em um só lugar.
+
+---
+
+## ✨ Funcionalidades Principais
+
+| Recurso | Descrição |
+| :--- | :--- |
+| **🧩 Multi-Addons Unificados** | Consulta simultaneamente todos os addons instalados (`manifest.json`), unindo todas as fontes disponíveis em filmes, séries e animes. |
+| **🎌 Aba Exclusiva de Animes** | Catálogos dedicados, banner em destaque, organização por temporadas e episódios completos. |
+| **📺 Modo Híbrido (Celular + TV Box)** | Adaptação automática de escala, foco luminoso para controle remoto e modo de alta performance para TV Boxes antigas. |
+| **🎥 Player Avançado** | Troca de servidor/fonte no meio do vídeo mantendo o minuto exato, legendas personalizáveis, ajuste de proporção (*Aspect Ratio*), velocidade, timer de sono e suporte P2P/Magnet. |
+| **📥 Downloads Offline** | Baixe episódios e filmes para assistir sem conexão com a internet. |
+| **☁️ Sincronização & Perfis** | Pareamento rápido entre Celular e TV via QR Code, até 4 perfis separados e backup completo em `.json`. |
+| **🔄 Auto-Atualização** | Conectado diretamente a este repositório para avisar sempre que uma nova release for publicada. |
+
+---
+
+## 📲 Como Instalar
+
+### 📱 No Celular Android
+1. Acesse a página oficial de **[Releases](https://github.com)**.
+2. Toque no arquivo **`.apk`** na seção **Assets** para fazer o download.
+3. Abra o arquivo baixado e confirme a instalação (habilite *"Instalar apps desconhecidos"* se solicitado).
+
+### 📺 Na Smart TV / Google TV / TV Box
+1. Instale o aplicativo **Downloader** ou **Send Files to TV** na sua TV Box.
+2. Envie o arquivo `.apk` baixado ou acesse diretamente: `https://github.com`.
+3. Instale o aplicativo — ele aparecerá automaticamente na tela inicial da sua TV.
+
+---
+
+## 🔄 Como Atualizar o Aplicativo
+Abra o **CineStream** -> vá em **Configurações** -> clique em **Verificar Atualizações no GitHub**. Se houver uma versão mais nova que a instalada, o aplicativo abrirá a página de download automaticamente mantendo todos os seus addons, perfis e progresso salvos.
