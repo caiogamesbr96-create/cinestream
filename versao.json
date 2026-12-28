@@ -1,5 +1,15 @@
 {
-  "version": "1.2.0",
-  "releaseUrl": "https://github.com/releases/latest",
-  "notes": "Novos filtros, player melhorado e correções de episódios."
+  "appName": "CineStream",
+  "version": "1.3.0",
+  "versionCode": 130,
+  "mandatory": false,
+  "releaseDate": "2026-12-28",
+  "releaseUrl": "https://github.com",
+  "apkUrl": "https://github.com",
+  "platforms": [
+    "Android Mobile",
+    "Android TV / Google TV",
+    "TV Box"
+  ],
+  "notes": "🚀 Grande Atualização v1.3.0:\n• Nova aba dedicada de Animes com catálogos completos.\n• Correção no buscador de fontes: agora reúne TODAS as fontes de TODOS os addons ativos juntos.\n• Otimização extrema de desempenho e controle remoto para TV Box e Smart TV.\n• Vínculo oficial automático com o GitHub para atualizações."
 }
